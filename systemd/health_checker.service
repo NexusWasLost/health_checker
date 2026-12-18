@@ -1,0 +1,6 @@
+[Unit]
+Description=A mini Linux health check service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/health_checker/health.sh

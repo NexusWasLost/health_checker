@@ -1,0 +1,11 @@
+[Unit]
+Description=Schedule Linux health checker
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=30min
+Persistent=true
+Unit=health_checker.service
+
+[Install]
+WantedBy=timers.target

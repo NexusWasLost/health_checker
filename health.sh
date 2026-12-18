@@ -1,8 +1,8 @@
 #!/bin/bash
 
 #for logging
-LOG_DIR="/var/log/health-check"
-LOG_FILE="$LOG_DIR/health-check.log"
+LOG_DIR="/var/log/health_checker"
+LOG_FILE="$LOG_DIR/health_checker.log"
 mkdir -p "$LOG_DIR"
 touch "$LOG_FILE"
 exec >> "$LOG_FILE" 2>&1

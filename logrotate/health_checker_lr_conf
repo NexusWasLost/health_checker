@@ -1,0 +1,10 @@
+/var/log/health-check/health_check.log {
+    daily
+    rotate 7
+    compress
+    missingok
+    notifempty 
+    postrotate
+	touch /var/log/health-check/health_check.log
+    endscript
+}

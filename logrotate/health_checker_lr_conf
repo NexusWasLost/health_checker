@@ -1,10 +1,10 @@
-/var/log/health-check/health_checker.log {
+/var/log/health_checker/health_checker.log {
     daily
     rotate 7
     compress
     missingok
     notifempty 
     postrotate
-	touch /var/log/health-check/health_check.log
+	touch /var/log/health_checker/health_checker.log
     endscript
 }

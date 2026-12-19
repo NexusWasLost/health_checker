@@ -1,4 +1,4 @@
-/var/log/health-check/health_check.log {
+/var/log/health-check/health_checker.log {
     daily
     rotate 7
     compress
